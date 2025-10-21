@@ -1,2 +1,1 @@
-print("sai rock" \
-"")
+print("sai rock")
